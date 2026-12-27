@@ -1,0 +1,65 @@
+{
+    "AgentRunner": {
+        "checkpoints": [
+            {
+                "steps": 499919,
+                "file_path": "results\\AgentRunner_Train\\AgentRunner\\AgentRunner-499919.onnx",
+                "reward": 4.379166727264722,
+                "creation_time": 1798122991.7024198,
+                "auxillary_file_paths": [
+                    "results\\AgentRunner_Train\\AgentRunner\\AgentRunner-499919.pt"
+                ]
+            },
+            {
+                "steps": 999912,
+                "file_path": "results\\AgentRunner_Train\\AgentRunner\\AgentRunner-999912.onnx",
+                "reward": 11.486667509873708,
+                "creation_time": 1798125412.447128,
+                "auxillary_file_paths": [
+                    "results\\AgentRunner_Train\\AgentRunner\\AgentRunner-999912.pt"
+                ]
+            },
+            {
+                "steps": 1499970,
+                "file_path": "results\\AgentRunner_Train\\AgentRunner\\AgentRunner-1499970.onnx",
+                "reward": 7.006923548074869,
+                "creation_time": 1798127874.6714659,
+                "auxillary_file_paths": [
+                    "results\\AgentRunner_Train\\AgentRunner\\AgentRunner-1499970.pt"
+                ]
+            },
+            {
+                "steps": 1999958,
+                "file_path": "results\\AgentRunner_Train\\AgentRunner\\AgentRunner-1999958.onnx",
+                "reward": 6.812857471193586,
+                "creation_time": 1798130944.5628119,
+                "auxillary_file_paths": [
+                    "results\\AgentRunner_Train\\AgentRunner\\AgentRunner-1999958.pt"
+                ]
+            },
+            {
+                "steps": 2000086,
+                "file_path": "results\\AgentRunner_Train\\AgentRunner\\AgentRunner-2000086.onnx",
+                "reward": 6.812857471193586,
+                "creation_time": 1798130944.625321,
+                "auxillary_file_paths": [
+                    "results\\AgentRunner_Train\\AgentRunner\\AgentRunner-2000086.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 2000086,
+            "file_path": "results\\AgentRunner_Train\\AgentRunner.onnx",
+            "reward": 6.812857471193586,
+            "creation_time": 1798130944.625321,
+            "auxillary_file_paths": [
+                "results\\AgentRunner_Train\\AgentRunner\\AgentRunner-2000086.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.8.0+cpu"
+    }
+}

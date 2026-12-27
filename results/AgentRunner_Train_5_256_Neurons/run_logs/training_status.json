@@ -1,0 +1,65 @@
+{
+    "AgentRunner": {
+        "checkpoints": [
+            {
+                "steps": 2499913,
+                "file_path": "results\\AgentRunner_Train_5_256_Neurons\\AgentRunner\\AgentRunner-2499913.onnx",
+                "reward": 11.537255423910478,
+                "creation_time": 1798282368.3926754,
+                "auxillary_file_paths": [
+                    "results\\AgentRunner_Train_5_256_Neurons\\AgentRunner\\AgentRunner-2499913.pt"
+                ]
+            },
+            {
+                "steps": 2999876,
+                "file_path": "results\\AgentRunner_Train_5_256_Neurons\\AgentRunner\\AgentRunner-2999876.onnx",
+                "reward": 10.810833901166916,
+                "creation_time": 1798284850.5698695,
+                "auxillary_file_paths": [
+                    "results\\AgentRunner_Train_5_256_Neurons\\AgentRunner\\AgentRunner-2999876.pt"
+                ]
+            },
+            {
+                "steps": 3499876,
+                "file_path": "results\\AgentRunner_Train_5_256_Neurons\\AgentRunner\\AgentRunner-3499876.onnx",
+                "reward": 10.392581128305004,
+                "creation_time": 1798287259.254184,
+                "auxillary_file_paths": [
+                    "results\\AgentRunner_Train_5_256_Neurons\\AgentRunner\\AgentRunner-3499876.pt"
+                ]
+            },
+            {
+                "steps": 3999974,
+                "file_path": "results\\AgentRunner_Train_5_256_Neurons\\AgentRunner\\AgentRunner-3999974.onnx",
+                "reward": 17.52345324414117,
+                "creation_time": 1798289687.6668684,
+                "auxillary_file_paths": [
+                    "results\\AgentRunner_Train_5_256_Neurons\\AgentRunner\\AgentRunner-3999974.pt"
+                ]
+            },
+            {
+                "steps": 4000055,
+                "file_path": "results\\AgentRunner_Train_5_256_Neurons\\AgentRunner\\AgentRunner-4000055.onnx",
+                "reward": 17.72267526526784,
+                "creation_time": 1798289687.721083,
+                "auxillary_file_paths": [
+                    "results\\AgentRunner_Train_5_256_Neurons\\AgentRunner\\AgentRunner-4000055.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 4000055,
+            "file_path": "results\\AgentRunner_Train_5_256_Neurons\\AgentRunner.onnx",
+            "reward": 17.72267526526784,
+            "creation_time": 1798289687.721083,
+            "auxillary_file_paths": [
+                "results\\AgentRunner_Train_5_256_Neurons\\AgentRunner\\AgentRunner-4000055.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.8.0+cpu"
+    }
+}

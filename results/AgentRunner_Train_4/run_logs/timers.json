@@ -1,0 +1,54 @@
+{
+    "name": "root",
+    "metadata": {
+        "timer_format_version": "0.1.0",
+        "start_time_seconds": "1798254263",
+        "python_version": "3.10.12 | packaged by Anaconda, Inc. | (main, Jul  5 2023, 19:01:18) [MSC v.1916 64 bit (AMD64)]",
+        "command_line_arguments": "C:\\Users\\ASUS\\anaconda3\\envs\\ai-runner-rl\\Scripts\\mlagents-learn Assets/config/architecture.yaml --run-id=AgentRunner_Train_4 --resume --env=C:\\Users\\ASUS\\Documents\\ai-runner\\ai-runner exe --num-envs=15 --time-scale=10",
+        "mlagents_version": "1.1.0",
+        "mlagents_envs_version": "1.1.0",
+        "communication_protocol_version": "1.5.0",
+        "pytorch_version": "2.8.0+cpu",
+        "numpy_version": "1.23.5",
+        "end_time_seconds": "1798254291"
+    },
+    "total": 27.241697299992666,
+    "count": 1,
+    "self": 2.7489865999668837,
+    "children": {
+        "run_training.setup": {
+            "total": 3.0939672000240535,
+            "count": 1,
+            "self": 3.0939672000240535
+        },
+        "TrainerController.start_learning": {
+            "total": 21.39874350000173,
+            "count": 1,
+            "self": 0.00023260002490133047,
+            "children": {
+                "TrainerController._reset_env": {
+                    "total": 21.12120350007899,
+                    "count": 1,
+                    "self": 21.12120350007899
+                },
+                "trainer_threads": {
+                    "total": 1.2998934835195541e-06,
+                    "count": 1,
+                    "self": 1.2998934835195541e-06
+                },
+                "TrainerController._save_models": {
+                    "total": 0.27730610000435263,
+                    "count": 1,
+                    "self": 0.025046200025826693,
+                    "children": {
+                        "RLTrainer._checkpoint": {
+                            "total": 0.25225989997852594,
+                            "count": 1,
+                            "self": 0.25225989997852594
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
